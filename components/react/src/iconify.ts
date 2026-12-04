@@ -4,6 +4,7 @@ import type { IconifyJSON, IconifyIcon } from '@iconify/types';
 
 // Core
 import type { IconifyIconName } from '@iconify/utils/lib/icon/name';
+import { stringToIcon } from '@iconify/utils/lib/icon/name';
 import type { IconifyIconSize } from '@iconify/utils/lib/customisations/defaults';
 import type { IconifyStorageFunctions } from '@iconify/core/lib/storage/functions';
 import {
@@ -273,17 +274,20 @@ function IconComponent(props: InternalIconProps): JSX.Element {
 			return;
 		}
 
-		// New icon or got icon data
-		const data = getIconData(name);
+		const icon =
+			typeof name === 'string'
+				? stringToIcon(name, true, allowSimpleNames())
+				: null;
+		const data = icon ? getIconData(icon) : null;
 		if (
 			changeState({
 				name,
 				data,
 			})
 		) {
-			if (data === undefined) {
-				// Load icon, update state when done
-				const callback = loadIcons([name], updateState);
+			if (data === undefined && icon?.prefix) {
+				// Only icons with a prefix can be loaded from the API.
+				const callback = loadIcons([icon], updateState);
 				setAbort({
 					callback,
 				});
