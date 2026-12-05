@@ -1,6 +1,7 @@
 {
 	"name": "@iconify-icon/nuxt3-demo",
 	"private": true,
+	"type": "module",
 	"scripts": {
 		"build": "nuxt build",
 		"dev": "nuxt dev",
@@ -9,6 +10,6 @@
 		"postinstall": "nuxt prepare"
 	},
 	"devDependencies": {
-		"nuxt": "^4.7.0"
+		"nuxt": "^4.7.1"
 	}
 }

@@ -14,6 +14,6 @@
 	},
 	"devDependencies": {
 		"@iconify-icon/react": "workspace:*",
-		"@iconify-icons/mdi-light": "^2.0.0"
+		"@iconify-icons/mdi-light": "^2.0.1"
 	}
 }

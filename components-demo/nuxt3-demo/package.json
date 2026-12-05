@@ -1,6 +1,7 @@
 {
 	"name": "@iconify-demo/nuxt3",
 	"private": true,
+	"type": "module",
 	"scripts": {
 		"build": "nuxt build",
 		"dev": "nuxt dev",
@@ -12,6 +13,6 @@
 		"@iconify/vue": "workspace:*"
 	},
 	"devDependencies": {
-		"nuxt": "^4.7.0"
+		"nuxt": "^4.7.1"
 	}
 }
