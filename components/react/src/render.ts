@@ -110,7 +110,10 @@ export const render = (
 		const iconName = stringToIcon(name, false, true);
 		if (iconName) {
 			const classNames: string[] = ['iconify'];
-			const props: (keyof typeof iconName)[] = ['provider', 'prefix'] as const;
+			const props: (keyof typeof iconName)[] = [
+				'provider',
+				'prefix',
+			] as const;
 			for (const prop of props) {
 				if (iconName[prop]) {
 					classNames.push('iconify--' + iconName[prop]);
@@ -145,14 +148,16 @@ export const render = (
 			// Merge class names
 			case 'className':
 				componentProps[key] =
-					(componentProps[key] ? componentProps[key] + ' ' : '') + value;
+					(componentProps[key] ? componentProps[key] + ' ' : '') +
+					value;
 				break;
 
 			// Boolean attributes
 			case 'inline':
 			case 'hFlip':
 			case 'vFlip':
-				customisations[key] = value === true || value === 'true' || value === 1;
+				customisations[key] =
+					value === true || value === 'true' || value === 1;
 				break;
 
 			// Flip as string: 'horizontal,vertical'
@@ -210,8 +215,6 @@ export const render = (
 
 		// Add icon stuff
 		Object.assign(componentProps, renderAttribs);
-
-		// Add icon stuff
 		componentProps.dangerouslySetInnerHTML = {
 			__html: cleanUpInnerHTML(replaceIDs(item.body)),
 		};
