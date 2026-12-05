@@ -98,8 +98,10 @@ describe('Testing IconifyStorageFunctions', () => {
 
 		// Empty
 		expect(iconLoaded(testName)).toBe(false);
-		expect(getIconData(testName)).toBeUndefined();
-		expect(getIcon(testName)).toBeUndefined();
+
+		// Should return null as if icon is missing
+		expect(getIconData(testName)).toBeNull();
+		expect(getIcon(testName)).toBeNull();
 
 		// Add and test one icon (icon should not be added)
 		expect(
@@ -107,7 +109,11 @@ describe('Testing IconifyStorageFunctions', () => {
 				body: '<g />',
 			})
 		).toBe(false);
+
+		// Should fail because name is invalid
 		expect(iconLoaded(testName)).toBe(false);
+		expect(getIconData(testName)).toBeNull();
+		expect(getIcon(testName)).toBeNull();
 	});
 
 	it('Invalid icon set', () => {

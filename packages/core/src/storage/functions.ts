@@ -72,9 +72,13 @@ export function getIconData(
 		const storage = getStorage(icon.provider, icon.prefix);
 		const iconName = icon.name;
 		return (
-			storage.icons[iconName] || (storage.missing.has(iconName) ? null : void 0)
+			storage.icons[iconName] ||
+			(storage.missing.has(iconName) ? null : void 0)
 		);
 	}
+
+	// Invalid icon name, return null to mark as missing so component won't attempt to load it
+	return null;
 }
 
 /**
