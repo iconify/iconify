@@ -67,7 +67,7 @@
 		"@vitest/browser-playwright": "^5.1.2",
 		"playwright": "^1.65.2",
 		"rimraf": "^6.1.4",
-		"rollup": "^4.70.0",
+		"rollup": "^4.70.2",
 		"rollup-plugin-svelte": "^7.2.3",
 		"svelte": "^5.60.2",
 		"svelte-preprocess": "^6.0.6",
