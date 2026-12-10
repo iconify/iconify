@@ -64,7 +64,7 @@
 		"playwright": "^1.65.2",
 		"react": "^19.3.1",
 		"rimraf": "^6.1.4",
-		"rollup": "^4.70.0",
+		"rollup": "^4.70.2",
 		"vitest-browser-react": "^2.3.0"
 	},
 	"peerDependencies": {
