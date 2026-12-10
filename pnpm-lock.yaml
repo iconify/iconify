@@ -325,8 +325,8 @@ importers:
   components-demo/sveltekit-demo:
     dependencies:
       '@fontsource/fira-mono':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
     devDependencies:
       '@iconify/svelte':
         specifier: workspace:*
@@ -1761,8 +1761,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fontsource/fira-mono@5.3.0':
-    resolution: {integrity: sha512-FZzRwKhpoXQU1uhEGKUg5AHUUdfiaTXxGCdBBeGHUmcZaqEDEmndSVvpXHkSViH25f/UiWfhcWTib+6A8o4qeQ==}
+  '@fontsource/fira-mono@5.3.1':
+    resolution: {integrity: sha512-RQ+cZ3Os9Qh7TQGZJbB8DWik5KaBOdD06IwY6W3SDcdfKL0gT0akCZ7Ly81xrq4O0Hl3Y9HMUXx+h4DwEAABEg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1823,6 +1823,11 @@ packages:
 
   '@iconify/css-react@1.0.4':
     resolution: {integrity: sha512-q69ANSoNQ45YXSzzDayPjj8JI6eObVzzOJb45tv9+AwXcLbalHjz7uLGExtITbwMx4X6Vpez6Lf5+TSgt+916g==}
+    peerDependencies:
+      react: '>=18.0.0'
+
+  '@iconify/css-react@1.0.5':
+    resolution: {integrity: sha512-OuRxpWolGq5qaTv6I/fWYxsts22tZmchiPSATuJX2SxfysjygkXscmKT90TseaqE7X+3gF/21E830Uob1MxwmQ==}
     peerDependencies:
       react: '>=18.0.0'
 
@@ -4809,6 +4814,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@14.0.6:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
@@ -8442,7 +8448,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fontsource/fira-mono@5.3.0': {}
+  '@fontsource/fira-mono@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -8522,6 +8528,11 @@ snapshots:
       '@iconify/types': 2.0.0
       react: 19.3.1
 
+  '@iconify/css-react@1.0.5(react@19.3.1)':
+    dependencies:
+      '@iconify/types': 2.0.0
+      react: 19.3.1
+
   '@iconify/css-solid@1.1.2(solid-js@1.9.20)':
     dependencies:
       '@iconify/types': 2.0.0
@@ -8539,7 +8550,7 @@ snapshots:
 
   '@iconify/glyphs-poly-react-test@file:components-css-demo/react-demo/iconify-glyphs-poly-react-test-1.0.0.tgz(react@19.3.1)':
     dependencies:
-      '@iconify/css-react': 1.0.4(react@19.3.1)
+      '@iconify/css-react': 1.0.5(react@19.3.1)
     transitivePeerDependencies:
       - react
 
@@ -8563,7 +8574,7 @@ snapshots:
 
   '@iconify/ri-react-test@file:components-css-demo/react-demo/iconify-ri-react-test-1.0.0.tgz(react@19.3.1)':
     dependencies:
-      '@iconify/css-react': 1.0.4(react@19.3.1)
+      '@iconify/css-react': 1.0.5(react@19.3.1)
     transitivePeerDependencies:
       - react
 
