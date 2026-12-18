@@ -10,7 +10,7 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"dependencies": {
-		"@fontsource/fira-mono": "^5.3.0"
+		"@fontsource/fira-mono": "^5.3.1"
 	},
 	"devDependencies": {
 		"@iconify/svelte": "workspace:*",
